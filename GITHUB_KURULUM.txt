@@ -1,0 +1,22 @@
+# Metin2 Süre Hatırlatıcı
+
+GitHub Actions ile otomatik Windows x64 EXE üretir.
+
+## GitHub'a yükleme
+
+1. GitHub'da yeni bir repository oluştur.
+2. Bu ZIP'in içindeki dosyaları repository'ye yükle.
+3. Repository'de **Actions** sekmesine gir.
+4. **Windows EXE Build** workflow'unu seç.
+5. **Run workflow** butonuna bas.
+6. İşlem tamamlanınca oluşan workflow çalışmasına gir.
+7. **Artifacts** bölümünden `Metin2SureHatirlatici-Windows-x64` dosyasını indir.
+
+Üretilen uygulama:
+- Windows x64
+- .NET 8
+- Self-contained
+- Tek EXE
+- Ayrı .NET kurulumu gerektirmez
+
+Not: GitHub Actions Windows runner üzerinde derleme yapar.
