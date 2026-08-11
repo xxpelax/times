@@ -16,7 +16,7 @@ public class MainForm : Form
     private readonly Button addButton = new();
     private readonly Button deleteButton = new();
     private readonly ListView list = new();
-    private readonly Timer timer = new();
+    private readonly System.Windows.Forms.Timer timer = new();
 
     public MainForm()
     {
